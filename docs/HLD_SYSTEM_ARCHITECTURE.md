@@ -19,12 +19,12 @@ This document outlines the high-level architecture of the Ride-Hailing platform.
 
 ```mermaid
 graph TD
-    Client[Client Apps (Web/Mobile)]
-    LB[Load Balancer / Nginx]
-    API[Backend API (Node.js/Express)]
-    WS[WebSocket Server]
-    DB[(PostgreSQL)]
-    Redis[(Redis Cache/PubSub)]
+    Client["Client Apps (Web/Mobile)"]
+    LB["Load Balancer / Nginx"]
+    API["Backend API (Node.js/Express)"]
+    WS["WebSocket Server"]
+    DB[("PostgreSQL")]
+    Redis[("Redis Cache/PubSub")]
     
     Client -->|HTTP/REST| LB
     Client -->|WebSocket| LB
